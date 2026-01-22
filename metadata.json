@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Veritas Research",
+  "description": "A high-performance AI-powered research assistant helping researchers discover trustworthy, verified sources and avoid misinformation through deep credibility analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
